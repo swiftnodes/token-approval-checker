@@ -1,0 +1,17 @@
+{
+  "name": "token-approval-checker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Security tool that scans a wallet for active ERC-20 token approvals across multiple EVM chains. Surfaces unlimited-allowance grants that could drain you in a single tx.",
+  "bin": {
+    "approval-checker": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node --enable-source-maps src/cli.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "viem": "^2.21.0"
+  }
+}
